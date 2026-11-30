@@ -7,5 +7,5 @@ COPY --chown=node:node . .
 RUN npm run build
 RUN npm run generate
 
-FROM nginx:1.31.9
+FROM nginx:1.31.10
 COPY --from=build /app/dist /usr/share/nginx/html
